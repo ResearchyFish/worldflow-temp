@@ -32,6 +32,7 @@
 
   const stars = $$('.author-star'), credit = $('#internship');
   function showCredit(which){
+    if(which)credit.textContent=which.getAttribute('aria-label');
     credit.hidden = !which;
     stars.forEach(b=>b.setAttribute('aria-expanded',String(b===which)));
   }
